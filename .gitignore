@@ -1,0 +1,74 @@
+# ------------------------------
+# Python / virtualenv
+# ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# ------------------------------
+# OS / Editor junk
+# ------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.log
+
+# ------------------------------
+# Environment & secrets
+# ------------------------------
+.env
+.env.local
+.env.*
+*.env
+.streamlit/secrets.toml
+
+# ------------------------------
+# Streamlit / cache
+# ------------------------------
+.streamlit/cache/
+.streamlit/config.toml
+
+# ------------------------------
+# Data outputs
+# ------------------------------
+data/raw/
+data/processed/
+reports/
+logs/
+*.csv
+*.html
+
+# ------------------------------
+# Jupyter notebooks (optional)
+# ------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# ------------------------------
+# System / misc
+# ------------------------------
+# Mac, Linux, Windows
+.AppleDouble
+.LSOverride
+Icon?
+ehthumbs.db
+Desktop.ini
+
+# ------------------------------
+# n8n / ghost (if reused locally)
+# ------------------------------
+*.sqlite
+.n8n/
+ghost_content/
